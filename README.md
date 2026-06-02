@@ -1,0 +1,2 @@
+# Deep-Technique-used-for-Classifying-CT-image-for-Accurate-Disease-and-Early-Detection-of-Disease
+Lung Cancer Detection System is a deep learning-based web application that classifies CT scan images into Normal, Benign, and Malignant categories using a Convolutional Neural Network (CNN). It integrates Grad-CAM for visual explanations, highlighting affected regions and providing interpretable, AI-assisted diagnosis support.
